@@ -1,20 +1,20 @@
 class Okf < Formula
   desc "Domain-neutral, Git-native persistent project memory for AI agents (OKF v0.2)"
   homepage "https://github.com/okf-memory/okf-agent-memory"
-  version "0.9.0"
+  version "0.9.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.0/okf-darwin-arm64"
-      sha256 "8062668eb58e97981fd73423f9e73a27dbab3a87d9572fe07ef3ed411640c076"
+      url "https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.1/okf-darwin-arm64"
+      sha256 "3d46b23c073876ad1aeb3651706b53dcb19c1c0c4ba4720fc650b030573936f1"
 
       def install
         bin.install "okf-darwin-arm64" => "okf"
       end
     else
-      url "https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.0/okf-darwin-amd64"
-      sha256 "77bd7bf46fcfa11c6c9ad8b357c7bab5b221cb0a0566c8020c83a8804d6107c7"
+      url "https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.1/okf-darwin-amd64"
+      sha256 "126ac0f2e131992a33792bce32bc48ebb84c0cc27e8ded9b54594a0a04275a93"
 
       def install
         bin.install "okf-darwin-amd64" => "okf"
@@ -24,15 +24,15 @@ class Okf < Formula
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.0/okf-linux-arm64"
-      sha256 "864a8b1f1aa985731d3a25a2d37520dba12a9a4dbe4b446f39a7777bbfa53079"
+      url "https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.1/okf-linux-arm64"
+      sha256 "b96d3a2b1d8228e59c410e9479ab66d298b39f70175b3147f1d5d07b1816397b"
 
       def install
         bin.install "okf-linux-arm64" => "okf"
       end
     else
-      url "https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.0/okf-linux-amd64"
-      sha256 "9f866288c53c9acf157b3875aecb5d3acc6de118782b7d76a503a0251a83977f"
+      url "https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.1/okf-linux-amd64"
+      sha256 "0f3659a7b066b32c51c170d19f42a51cf714f642f7fe8632896f400feed517e5"
 
       def install
         bin.install "okf-linux-amd64" => "okf"
