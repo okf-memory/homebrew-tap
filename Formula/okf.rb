@@ -1,5 +1,5 @@
 class Okf < Formula
-  desc "Domain-neutral, Git-native persistent project memory for AI agents (OKF v0.2)"
+  desc "Domain-neutral, Git-native persistent project memory for AI agents (OKF v0.3)"
   homepage "https://github.com/okf-memory/okf-agent-memory"
   version "0.9.1"
   license "MIT"
@@ -7,7 +7,7 @@ class Okf < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/okf-memory/okf-agent-memory/releases/download/v0.9.1/okf-darwin-arm64"
-      sha256 "3d46b23c073876ad1aeb3651706b53dcb19c1c0c4ba4720fc650b030573936f1"
+      sha256 "d46b23c073876ad1aeb3651706b53dcb19c1c0c4ba4720fc650b030573936f1"
 
       def install
         bin.install "okf-darwin-arm64" => "okf"

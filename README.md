@@ -1,6 +1,6 @@
 # OKF Homebrew Tap
 
-Official Homebrew tap for **OKF Agent Memory** (`okf`) — the domain-neutral, Git-native persistent project memory engine for AI coding agents based on the Open Knowledge Format (OKF) v0.2.
+Official Homebrew tap for **OKF Agent Memory** (`okf`) — the domain-neutral, Git-native persistent project memory engine for AI coding agents based on the Open Knowledge Format (OKF) v0.3.
 
 ---
 
